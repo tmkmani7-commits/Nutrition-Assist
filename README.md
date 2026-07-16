@@ -165,6 +165,6 @@ The primary goal of NutriCheck is to empower users to make healthier dietary dec
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author:    ACHYUTHA SAI
 
 Developed as a full-stack nutrition management solution focused on health tracking, food analysis, and wellness improvement.
